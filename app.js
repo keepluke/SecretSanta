@@ -60,7 +60,7 @@ function draw(force) {
   if (v === 'chat') paintMsgs();
 }
 const wall = clickable => `<div class="wall">${S.ev.people.map(p => `<button ${clickable ? `data-act="pin" data-id="${p.id}"` : 'disabled'}><span class="av">${esc(p.avatar)}</span>${esc(p.name)}</button>`).join('') || '<p class="mute">Nessuno ancora: sii il primo!</p>'}</div>`;
-const info = () => `<div class="card"><h1>🎄 ${esc(S.ev.name)}</h1><p><span class="pill">${S.ev.count} iscritti</span></p>
+const info = () => `<div class="card hero"><h1>🎄 ${esc(S.ev.name)}</h1><p><span class="pill">${S.ev.count} iscritti</span></p>
   <p>💰 Budget: <b>${esc(S.ev.budget)}</b>${S.ev.date ? ` · 📅 <b>${esc(S.ev.date)}</b>` : ''}</p>${S.ev.message ? `<p>${esc(S.ev.message)}</p>` : ''}
   <p class="mute">${S.ev.host_plays ? '🎁 L’organizzatore partecipa e non può vedere gli abbinamenti.' : '👀 L’organizzatore non partecipa e può vedere gli abbinamenti.'}</p></div>`;
 
